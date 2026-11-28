@@ -31,6 +31,7 @@ function isId(value) {
 // GET /api/booths?expoId=...
 var getBooths = async function (req, res) {
     try {
+        await waitlist.expireOffers().catch(function () {});
         var expoId = req.query.expoId;
         if (!isId(expoId)) return fail(res, 400, 'expoId is required');
 
