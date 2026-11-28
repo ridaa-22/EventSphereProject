@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.005em;
+}
+
+/* Paragraph aur body text ko thoda bada aur readable karna */
+.text-xs {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.text-sm {
+  font-size: 0.975rem;
+  line-height: 1.7;
+}
+
+.text-base {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+/* Headings ko thoda tight aur strong banana */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
