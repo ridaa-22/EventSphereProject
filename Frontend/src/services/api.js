@@ -1,7 +1,13 @@
 import axios from "axios";
 
+const rawUrl =
+  import.meta.env.VITE_BACKEND_URL ||
+  "https://event-sphere-project-ecru.vercel.app";
+
+const cleanUrl = rawUrl.replace(/\/+$/, "").replace(/\/api$/, "");
+
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: `${cleanUrl}/api`,
 });
 
 API.interceptors.request.use((config) => {
